@@ -1,6 +1,7 @@
-<<<<<<< HEAD
+
 first branch third file f3.txt
-=======
 second branch 3rd file
 fourth branch 3rd file 
->>>>>>> fourth
+second branch 3rd file
+first branch third file f3.txt
+third branch third file 
