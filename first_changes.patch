@@ -1,0 +1,69 @@
+diff --git a/change.patch b/change.patch
+new file mode 100644
+index 0000000..199bed8
+--- /dev/null
++++ b/change.patch
+@@ -0,0 +1,29 @@
++diff --git a/f1.txt b/f1.txt
++index e69de29..25019e0 100644
++--- a/f1.txt
+++++ b/f1.txt
++@@ -0,0 +1,4 @@
+++
+++second branch 1st file
+++first branch 1st file f1.txt
+++changes in third beanch 1st file 
++diff --git a/f2.txt b/f2.txt
++index e69de29..892a03e 100644
++--- a/f2.txt
+++++ b/f2.txt
++@@ -0,0 +1,5 @@
+++
+++seocnd branch 2nd files
+++
+++first brnach second file f2.txt
+++changes in third branch 2nd file
++diff --git a/f3.txt b/f3.txt
++new file mode 100644
++index 0000000..0af52e5
++--- /dev/null
+++++ b/f3.txt
++@@ -0,0 +1,4 @@
+++
+++second branch 3rd file
+++first branch third file f3.txt
+++third branch third file 
+diff --git a/f1.txt b/f1.txt
+index e69de29..ae4f23b 100644
+--- a/f1.txt
++++ b/f1.txt
+@@ -0,0 +1,6 @@
++<<<<<<< HEAD
++first branch 1st file f1.txt
++=======
++second branch 1st file
++fourth branch 1st file 
++>>>>>>> fourth
+diff --git a/f2.txt b/f2.txt
+index e69de29..c79cfd9 100644
+--- a/f2.txt
++++ b/f2.txt
+@@ -0,0 +1,6 @@
++<<<<<<< HEAD
++first brnach second file f2.txt
++=======
++seocnd branch 2nd files
++fourth banch 2nd file 
++>>>>>>> fourth
+diff --git a/f3.txt b/f3.txt
+new file mode 100644
+index 0000000..22b7851
+--- /dev/null
++++ b/f3.txt
+@@ -0,0 +1,6 @@
++<<<<<<< HEAD
++first branch third file f3.txt
++=======
++second branch 3rd file
++fourth branch 3rd file 
++>>>>>>> fourth
