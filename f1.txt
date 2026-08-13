@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 first branch 1st file f1.txt
+=======
+second branch 1st file
+fourth branch 1st file 
+>>>>>>> fourth

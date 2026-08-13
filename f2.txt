@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 first brnach second file f2.txt
+=======
+seocnd branch 2nd files
+fourth banch 2nd file 
+>>>>>>> fourth
